@@ -181,3 +181,15 @@ a:hover { color: var(--link-hover); text-decoration: underline; }
 @media (max-width: 768px) {
   .sidebar { align-self: stretch; width: 100%; }
 }
+
+/* Ground matching Claude Code Command Wiki: mustard by day, warm near-black by night.
+   Link and accent colors are darkened in light mode so they stay readable on mustard. */
+:root {
+  --bg: #ead893; --footer-bg: #e3cf84; --border: #d6c27a; --tint: #f1e3a8;
+  --muted: #5c5a52; --link: #1a6178; --link-hover: #12485a;
+  --c1: #1a6178; --c2: #9c3d28; --c3: #5a4282; --c4: #1d6b50;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #1c1915; --footer-bg: #161410; --border: #2e2a23; --tint: #27231d; }
+}
+:root[data-theme="dark"] { --bg: #1c1915; --footer-bg: #161410; --border: #2e2a23; --tint: #27231d; }
