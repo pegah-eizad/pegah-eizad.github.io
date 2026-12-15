@@ -39,6 +39,12 @@
     </aside>
 
     <main class="content">
+      <nav class="tabs" role="tablist">
+        <a href="#about" class="tab" role="tab" data-tab="about">About</a>
+        <a href="#projects" class="tab" role="tab" data-tab="projects">🛠️ Projects</a>
+      </nav>
+
+      <div class="tab-panel" id="tab-about" role="tabpanel">
       <section>
         <p>
           I'm a <span class="hl hl-1">senior software engineer and technical leader</span> with <span
@@ -55,10 +61,10 @@
 
       <h2>Technical Interests</h2>
       <p class="interests">
-        Scaling products and tech stack, tech debt minimization: AI automation and agentic orchestration, systems architecture, performance optimization for large-scale, cloud
+        Scaling products and tech stack, tech debt minimization: AI automation and agentic orchestration, systems architecture, TDD, performance optimization for large-scale, cloud
         infrastructure
         (AWS, Docker, Terraform), CI/CD and observability, and full-stack web and mobile
-        development (React, React Native, TypeScript, Express/Node.js, Django, GraphQL, PostgreSQL, MongoDB, Firebase+Row-level security).
+        development.
       </p>
 
       <h1>Timeline</h1>
@@ -94,15 +100,28 @@
       <ul class="stack">
         <li><strong>Frontend &amp; mobile:</strong> React, React Native, Expo, Redux / RTK Query, React Hook Form,
           Material UI</li>
-        <li><strong>Backend:</strong> Node.js / Express, NestJS, Django, GraphQL, gRPC, event-driven microservices,
-          Stripe</li>
+        <li><strong>Backend:</strong> Node.js / Express, NestJS, Django/REST API, GraphQL, gRPC, event-driven microservices</li>
         <li><strong>Data:</strong> PostgreSQL, MongoDB, Firebase</li>
         <li><strong>Infrastructure &amp; DevOps:</strong> AWS, Docker, Kubernetes, Terraform, GitHub Actions, SLURM clusters</li>
-        <li><strong>Testing &amp; observability:</strong> Jest, Cypress, pytest, Sentry</li>
-        <li><strong>Product &amp; design:</strong> Amplitude (analytics and A/B testing), Figma, Miro</li>
+        <li><strong>Testing &amp; observability:</strong> Jest, Cypress, pytest, Sentry, Datadog</li>
+        <li><strong>Product &amp; design:</strong> Amplitude (analytics and A/B testing), Figma, Miro, LaunchDarkly</li>
         <li><strong>Scientific computing:</strong> PyMOL, AlphaFold, BindCraft, Rosetta, Boltz, GROMACS</li>
         <li><strong>AI-assisted development:</strong> Claude Code</li>
       </ul>
+      </div>
+
+      <div class="tab-panel" id="tab-projects" role="tabpanel" hidden>
+        <div class="projects">
+          <a class="project-card" href="https://playlabsapp.com" target="_blank" rel="noopener">
+            <img src="images/playlabs.jpg" alt="PlayLabs homepage" loading="lazy">
+            <span class="project-name">playlabsapp.com</span>
+          </a>
+          <a class="project-card" href="https://pegah-eizad.github.io/claude-code-command-wiki/" target="_blank" rel="noopener">
+            <img src="images/claude-code-command-wiki.jpg" alt="Claude Code Command Wiki" loading="lazy">
+            <span class="project-name">Claude Code Command Wiki</span>
+          </a>
+        </div>
+      </div>
     </main>
   </div>
 
@@ -112,6 +131,21 @@
       <p>&copy; <span id="year">2026</span> Pegah Lily Eizadkhah</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      function show() {
+        var name = location.hash === '#projects' ? 'projects' : 'about';
+        document.querySelectorAll('.tab-panel').forEach(function (p) { p.hidden = p.id !== 'tab-' + name; });
+        document.querySelectorAll('.tab').forEach(function (t) {
+          var on = t.dataset.tab === name;
+          t.classList.toggle('active', on);
+          t.setAttribute('aria-selected', on);
+        });
+      }
+      window.addEventListener('hashchange', show);
+      show();
+    })();
+  </script>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
   <script>
     (function () {
