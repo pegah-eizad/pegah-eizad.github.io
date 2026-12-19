@@ -1,171 +1,420 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pegah Lily Eizadkhah</title>
+    <meta
+      name="description"
+      content="Pegah Lily Eizadkhah, Senior Software, AI, &amp; Product Engineer"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark")
+          document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+  </head>
 
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pegah Lily Eizadkhah</title>
-  <meta name="description" content="Pegah Lily Eizadkhah, Senior Software Engineer">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-  <script>
-    try {
-      var t = localStorage.getItem('theme');
-      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-    } catch (e) {}
-  </script>
-</head>
-
-<body>
-  <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
-    <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
-  </button>
-
-
-  <div class="wrap page">
-    <aside class="sidebar">
-      <div class="avatar">
-        <img src="images/profile.jpg" alt="Pegah Lily Eizadkhah"
-          onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'initials',textContent:'PE'}))">
+  <body>
+    <header class="bar">
+      <div class="wrap bar-inner">
+        <a class="mark" href="#top" aria-label="Back to top">PE</a>
+        <nav class="nav" aria-label="Sections">
+          <a class="side-link" href="#startup">Startup</a>
+          <a class="side-link" href="#projects">Projects</a>
+          <a href="#work">Work</a>
+          <a href="#stack">Stack</a>
+        </nav>
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch between light and dark theme"
+        >
+          <i class="fas fa-moon" aria-hidden="true"></i
+          ><i class="fas fa-sun" aria-hidden="true"></i>
+        </button>
       </div>
-      <h3 class="author-name">Pegah Lily Eizadkhah</h3>
-      <p class="author-bio">Senior Software Engineer</p>
-      <ul class="author-links">
-        <li><a href="mailto:eizadlily@gmail.com"><i class="fas fa-fw fa-envelope"></i> eizadlily@gmail.com</a></li>
-        <li><a class="icon-only" href="https://github.com/pegah-eizad" aria-label="GitHub" title="GitHub"><i class="fab fa-fw fa-github"></i> <span class="link-text">github.com/pegah-eizad</span></a></li>
-        <li><a class="icon-only" href="https://www.linkedin.com/in/pegah-eizadkhah-a8a239139/" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-fw fa-linkedin"></i> <span class="link-text">LinkedIn</span></a></li>
-        <li><a class="icon-only" href="https://x.com/lily_eizad" aria-label="X" title="X"><i class="fab fa-fw fa-x-twitter"></i> <span class="link-text">X</span></a></li>
-      </ul>
-    </aside>
+    </header>
 
-    <main class="content">
-      <nav class="tabs" role="tablist">
-        <a href="#about" class="tab" role="tab" data-tab="about">✨ About</a>
-        <a href="#projects" class="tab" role="tab" data-tab="projects">🛠️ Projects</a>
-      </nav>
-
-      <div class="tab-panel" id="tab-about" role="tabpanel">
-      <section>
-        <p>
-          I'm a <span class="hl hl-1">senior software engineer and technical leader</span> with <span
-            class="hl hl-2">ten years of experience</span> taking
-          web and mobile products from early stage to scale. Most of that time has been at
-          startups in fintech, healthcare, mobility, consumer apps, and scientific research pipelines where I've
-          taken ownership
-          <span class="hl hl-3">from implementation to production</span>: shaping product design, writing the specs
-          and acceptance criteria, designing testing layers and scalable code, instrumenting analytics and A/B tests to learn what users
-          actually value, and <span class="hl hl-4">architecting the systems and infrastructure</span> that accelerate
-          product and team growth.
+    <main id="top" class="wrap layout">
+      <section class="hero">
+        <h1 class="name"><span>Pegah <span class="lily">Lily</span></span> <span>Eizadkhah</span></h1>
+        <div class="intro">
+          <img
+            class="portrait"
+            src="images/profile.jpg"
+            alt="Pegah Lily Eizadkhah"
+            width="112"
+            height="112"
+          />
+          <div>
+            <p class="role">Senior Software, AI, &amp; Product Engineer</p>
+            <ul class="links">
+              <li>
+                <a href="mailto:eizadlily@gmail.com"
+                  ><i class="fas fa-envelope" aria-hidden="true"></i
+                  >eizadlily@gmail.com</a
+                >
+              </li>
+              <li>
+                <a href="https://github.com/pegah-eizad" aria-label="GitHub"
+                  ><i class="fab fa-github" aria-hidden="true"></i
+                  ><span class="link-text">GitHub</span></a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/pegah-eizadkhah-a8a239139/"
+                  aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin" aria-hidden="true"></i
+                  ><span class="link-text">LinkedIn</span></a
+                >
+              </li>
+              <li>
+                <a href="https://x.com/lily_eizad" aria-label="X"
+                  ><i class="fab fa-x-twitter" aria-hidden="true"></i
+                  ><span class="link-text">X</span></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="bio">
+          Ten years taking products from early-stage startup to scale across
+          fintech, healthtech, automotive, consumer apps, and scientific
+          research. I'm passionate about the systems and infrastructure products
+          run on: APIs and event-driven services, data models, cloud
+          infrastructure, CI/CD and observability, and the testing layers that
+          scale reliably. I design AI automation pipelines from A/B testing &
+          user discovery, to specifications, UX, implementation, verification,
+          model evaluation, and deployment.
         </p>
       </section>
 
-      <h2>Technical Interests</h2>
-      <p class="interests">
-        Scaling products and tech stack, tech debt minimization: AI automation and agentic orchestration, systems architecture, designing testing layers and TDD, performance optimization for large-scale, cloud
-        infrastructure
-        (AWS, Docker, Terraform), CI/CD and observability, and full-stack web and mobile
-        development.
-      </p>
-
-      <h1>Timeline</h1>
-      <ul>
-        <li><strong>2026 – Present:</strong> <span class="org">MovementX</span>, I work directly with the CTO on scaling
-          the
-          code, tech stack, and infrastructure of a healthtech platform.</li>
-        <li><strong>2026:</strong> <span class="org">Snow Lab, Colorado State University</span>, I built a
-          reproducible research
-          pipeline that runs at scale on a SLURM compute cluster.</li>
-        <li><strong>2025:</strong> <span class="org">Moment for Parents</span>, I built core MVP features of a mobile
-          app
-          for an NIH-funded startup, developed as part of a postpartum research study. Working directly under the
-          principal engineer.</li>
-        <li><strong>2023:</strong> <span class="org">Grifin</span>, I built the signup flow, user analytics and A/B
-          testing behind customer
-          discovery and monetization for a cross-platform investing app.</li>
-        <li><strong>2022:</strong> <span class="org">Autonomy</span>, I built internal billing tools on an event-driven
-          microservices platform
-          that grew 1,200 subscribers in 10 months, working directly with the CTO.</li>
-        <li><strong>2021 – 2022:</strong> <span class="org">Detroit Labs</span>, I co-designed the tech stack and built
-          an e-commerce app for
-          mobile and web from the ground up.</li>
-        <li><strong>2018 – 2021:</strong> <span class="org">Nexient</span>, I helped build logistics tooling for UPS,
-          mentored engineers, and
-          built web app features for Williams-Sonoma.</li>
-        <li><strong>2015 – 2017:</strong> <span class="org">BraveSoft</span>, I automated server maintenance and managed
-          production databases.
-        </li>
-      </ul>
-
-      <h1>Tech Stack</h1>
-      <ul class="stack">
-        <li><strong>Frontend &amp; mobile:</strong> React, React Native, Expo, Redux / RTK Query, React Hook Form,
-          Material UI</li>
-        <li><strong>Backend:</strong> Node.js / Express, NestJS, Django/REST API, GraphQL, gRPC, event-driven microservices</li>
-        <li><strong>Data:</strong> PostgreSQL, MongoDB, Firebase</li>
-        <li><strong>Infrastructure &amp; DevOps:</strong> AWS, Docker, Kubernetes, Terraform, GitHub Actions, SLURM clusters</li>
-        <li><strong>Testing &amp; observability:</strong> Jest, Cypress, pytest, Sentry, Datadog</li>
-        <li><strong>Product &amp; design:</strong> Amplitude (analytics and A/B testing), Figma, Miro, LaunchDarkly</li>
-        <li><strong>Scientific computing:</strong> PyMOL, AlphaFold, BindCraft, Rosetta, Boltz, GROMACS</li>
-        <li><strong>AI-assisted development:</strong> Claude Code</li>
-      </ul>
-      </div>
-
-      <div class="tab-panel" id="tab-projects" role="tabpanel" hidden>
-        <div class="projects">
-          <a class="project-card" href="https://playlabsapp.com" target="_blank" rel="noopener">
-            <img src="images/playlabs.jpg" alt="Inside the PlayLabs app" loading="lazy">
-            <span class="project-name">playlabsapp.com</span>
+      <aside class="side" aria-label="Projects">
+        <section
+          class="side-section"
+          id="startup"
+          aria-labelledby="startup-title"
+        >
+          <h2 id="startup-title">My Startup</h2>
+          <a
+            class="project"
+            href="https://playlabsapp.com"
+            target="_blank"
+            rel="noopener"
+          >
+            <img
+              src="images/playlabs.jpg"
+              alt="Inside the PlayLabs app"
+              loading="lazy"
+              width="800"
+              height="500"
+            />
+            <h3>PlayLabs</h3>
+            <p>
+              An AI-powered platform for education & empowering students to
+              learn through play.
+            </p>
+            <ul class="tech" aria-label="Tech used">
+              <li>Node.js / Express</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>Drizzle ORM</li>
+              <li>OpenAPI</li>
+              <li>Zod</li>
+              <li>WebSockets</li>
+              <li>Claude API</li>
+              <li>Clerk</li>
+              <li>Stripe</li>
+              <li>GitHub Actions</li>
+              <li>Expo</li>
+              <li>React Native</li>
+            </ul>
           </a>
-          <a class="project-card" href="https://pegah-eizad.github.io/claude-code-command-wiki/" target="_blank" rel="noopener">
-            <img src="images/claude-code-command-wiki.jpg" alt="Claude Code Command Wiki" loading="lazy">
-            <span class="project-name">Claude Code Command Wiki</span>
-          </a>
-        </div>
-      </div>
+        </section>
+
+        <section
+          class="side-section"
+          id="projects"
+          aria-labelledby="projects-title"
+        >
+          <h2 id="projects-title">Things I've built</h2>
+          <div class="projects">
+            <a
+              class="project"
+              href="https://pegah-eizad.github.io/claude-code-command-wiki/"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/claude-code-command-wiki.jpg"
+                alt="Claude Code Command Wiki"
+                loading="lazy"
+                width="800"
+                height="500"
+              />
+              <h3>Claude Code Command Wiki</h3>
+              <p>
+                An open-source visual reference for my most commonly used Claude
+                Code commands.
+              </p>
+            </a>
+          </div>
+        </section>
+      </aside>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <h2 id="work-title">Where I've worked</h2>
+        <ol class="timeline">
+          <li class="now">
+            <span class="years">2026 – now</span>
+            <div>
+              <h3>MovementX</h3>
+              <p>
+                Working directly with the CTO to scale the code, tech stack and
+                infrastructure of a healthtech platform.
+              </p>
+              <ul class="tech" aria-label="Tech used">
+                <li>Django REST</li>
+                <li>PostgreSQL</li>
+                <li>REST APIs</li>
+                <li>Payments</li>
+                <li>Sentry</li>
+                <li>React</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="years">2026</span>
+            <div>
+              <h3>Snow Lab, Colorado State University</h3>
+              <p>
+                Built a reproducible research pipeline that runs at scale on a
+                SLURM compute cluster.
+              </p>
+              <ul class="tech" aria-label="Tech used">
+                <li>Python</li>
+                <li>NumPy</li>
+                <li>Numba</li>
+                <li>SciPy</li>
+                <li>PyRosetta</li>
+                <li>SLURM</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="years">2025</span>
+            <div>
+              <h3>Moment for Parents</h3>
+              <p>
+                Built core MVP features of a mobile app for an NIH-funded
+                startup, part of a postpartum research study, working directly
+                under the principal engineer.
+              </p>
+              <ul class="tech" aria-label="Tech used">
+                <li>Express</li>
+                <li>TypeScript</li>
+                <li>MongoDB</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="years">2023</span>
+            <div>
+              <h3>Grifin</h3>
+              <p>
+                Built the signup flow, user analytics and A/B testing behind
+                customer discovery and monetization for a cross-platform
+                investing app.
+              </p>
+              <ul class="tech" aria-label="Tech used">
+                <li>Node.js / Express</li>
+                <li>AWS</li>
+                <li>React Native</li>
+                <li>Expo</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="years">2022</span>
+            <div>
+              <h3>Autonomy</h3>
+              <p>
+                Built internal billing tools on an event-driven microservices
+                platform that grew 1,200 subscribers in 10 months, working
+                directly with the CTO.
+              </p>
+              <ul class="tech" aria-label="Tech used">
+                <li>Go</li>
+                <li>Node.js</li>
+                <li>gRPC</li>
+                <li>Event-driven microservices</li>
+                <li>PostgreSQL</li>
+                <li>REST APIs</li>
+                <li>Terraform</li>
+                <li>GitHub Actions</li>
+                <li>Jest</li>
+                <li>TypeScript</li>
+                <li>React</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="years">2021 – 2022</span>
+            <div>
+              <h3>Detroit Labs</h3>
+              <p>
+                Co-designed the tech stack and built an e-commerce app for
+                mobile and web from the ground up.
+              </p>
+              <ul class="tech" aria-label="Tech used">
+                <li>Redux</li>
+                <li>MVVM</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="years">2018 – 2021</span>
+            <div>
+              <h3>Nexient</h3>
+              <p>
+                Helped build logistics tooling for UPS, mentored engineers, and
+                built web app features for Williams-Sonoma.
+              </p>
+              <ul class="tech" aria-label="Tech used">
+                <li>NestJS</li>
+                <li>GraphQL</li>
+                <li>MongoDB</li>
+                <li>React Native</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <span class="years">2015 – 2017</span>
+            <div>
+              <h3>BraveSoft</h3>
+              <p>
+                Automated server maintenance and managed production databases.
+              </p>
+              <ul class="tech" aria-label="Tech used">
+                <li>Oracle</li>
+                <li>PL/SQL</li>
+                <li>Bash</li>
+                <li>sed</li>
+                <li>awk</li>
+                <li>Linux</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" id="stack" aria-labelledby="stack-title">
+        <h2 id="stack-title">What I work with</h2>
+        <p class="interests">
+          I'm most interested in scaling products and their tech stacks while
+          keeping tech debt low: systems architecture, performance at scale,
+          cloud infrastructure, CI/CD and observability, testing layers and TDD,
+          AI automation and agentic orchestration, and full-stack web and mobile
+          development.
+        </p>
+        <dl class="stack">
+          <div>
+            <dt>Backend</dt>
+            <dd>
+              Node.js / Express, NestJS, Django REST, GraphQL, gRPC,
+              event-driven microservices
+            </dd>
+          </div>
+          <div>
+            <dt>Data</dt>
+            <dd>PostgreSQL, MongoDB, Firebase</dd>
+          </div>
+          <div>
+            <dt>Infrastructure and DevOps</dt>
+            <dd>
+              AWS, Docker, Kubernetes, Terraform, GitHub Actions, SLURM clusters
+            </dd>
+          </div>
+          <div>
+            <dt>Testing and observability</dt>
+            <dd>Jest, Cypress, pytest, Sentry, Datadog</dd>
+          </div>
+          <div>
+            <dt>AI-assisted development</dt>
+            <dd>Claude Code</dd>
+          </div>
+          <div>
+            <dt>Frontend and mobile</dt>
+            <dd>
+              React, React Native, Expo, Redux / RTK Query, React Hook Form,
+              Material UI
+            </dd>
+          </div>
+          <div>
+            <dt>Product and design</dt>
+            <dd>Amplitude, Figma, Miro, LaunchDarkly</dd>
+          </div>
+          <div>
+            <dt>Scientific computing</dt>
+            <dd>PyMOL, AlphaFold, BindCraft, Rosetta, Boltz, GROMACS</dd>
+          </div>
+        </dl>
+      </section>
     </main>
-  </div>
 
-  <footer class="page-footer">
-    <div class="wrap">
-      <a href="https://github.com/pegah-eizad"><i class="fab fa-fw fa-github"></i> GitHub</a>
-      <p>&copy; <span id="year">2026</span> Pegah Lily Eizadkhah</p>
-    </div>
-  </footer>
-  <script>
-    (function () {
-      function show() {
-        var name = location.hash === '#projects' ? 'projects' : 'about';
-        document.querySelectorAll('.tab-panel').forEach(function (p) { p.hidden = p.id !== 'tab-' + name; });
-        document.querySelectorAll('.tab').forEach(function (t) {
-          var on = t.dataset.tab === name;
-          t.classList.toggle('active', on);
-          t.setAttribute('aria-selected', on);
-        });
-      }
-      window.addEventListener('hashchange', show);
-      show();
-    })();
-  </script>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var media = window.matchMedia('(prefers-color-scheme: dark)');
-      function isDark() {
-        var t = root.getAttribute('data-theme');
-        return t ? t === 'dark' : media.matches;
-      }
-      function sync() { root.classList.toggle('is-dark', isDark()); }
-      document.querySelector('.theme-toggle').addEventListener('click', function () {
-        var next = isDark() ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        try { localStorage.setItem('theme', next); } catch (e) {}
+    <footer class="footer">
+      <div class="wrap">
+        <p>&copy; <span id="year">2026</span> Pegah Lily Eizadkhah</p>
+        <a href="mailto:eizadlily@gmail.com">Say hello</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var media = window.matchMedia("(prefers-color-scheme: dark)");
+        function isDark() {
+          var t = root.getAttribute("data-theme");
+          return t ? t === "dark" : media.matches;
+        }
+        function sync() {
+          root.classList.toggle("is-dark", isDark());
+        }
+        document
+          .querySelector(".theme-toggle")
+          .addEventListener("click", function () {
+            var next = isDark() ? "light" : "dark";
+            root.setAttribute("data-theme", next);
+            try {
+              localStorage.setItem("theme", next);
+            } catch (e) {}
+            sync();
+          });
+        media.addEventListener("change", sync);
         sync();
-      });
-      media.addEventListener('change', sync);
-      sync();
-    })();
-  </script>
-</body>
-
+      })();
+    </script>
+  </body>
 </html>
