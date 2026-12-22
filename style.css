@@ -214,7 +214,6 @@ h1, h2, h3, p { margin: 0; }
   }
   .side-section { padding-top: 0; }
   .side-link { display: none; }
-  .side-section + .side-section { margin-top: 2.25rem; padding-top: 2.25rem; border-top: 1px solid var(--line); }
   .side-section h2 { font-size: 1.4rem; margin-bottom: 1rem; }
   .side .projects { grid-template-columns: 1fr; gap: 1.5rem; }
   .side .project h3 { font-size: 1.15rem; margin-top: .75rem; }
