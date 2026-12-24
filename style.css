@@ -83,7 +83,7 @@ h1, h2, h3, p { margin: 0; }
 .hero { padding-top: clamp(3rem, 9vw, 7rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
 
 .name {
-  font-size: clamp(3.4rem, 16vw, 11rem);
+  font-size: clamp(1.7rem, 8vw, 5.5rem);
   line-height: .9;
   letter-spacing: -.035em;
   font-weight: 800;
