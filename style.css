@@ -80,7 +80,7 @@ h1, h2, h3, p { margin: 0; }
 .is-dark .theme-toggle .fa-sun { display: inline; }
 .is-dark .theme-toggle .fa-moon { display: none; }
 
-.hero { padding-top: clamp(3rem, 9vw, 7rem); padding-bottom: clamp(3rem, 7vw, 5rem); }
+.hero { padding-top: clamp(3rem, 9vw, 7rem); }
 
 .name {
   font-size: clamp(1.7rem, 8vw, 5.5rem);
