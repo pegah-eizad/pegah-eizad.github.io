@@ -51,7 +51,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
 h1, h2, h3, p { margin: 0; }
 
-.wrap { width: 100%; max-width: 68rem; margin: 0 auto; padding-inline: 1.5rem; }
+.wrap { width: 100%; max-width: 51rem; margin: 0 auto; padding-inline: 1.5rem; }
 
 .bar {
   position: sticky; top: 0; z-index: 10;
@@ -83,7 +83,7 @@ h1, h2, h3, p { margin: 0; }
 .hero { padding-top: clamp(3rem, 9vw, 7rem); }
 
 .name {
-  font-size: clamp(2.7rem, 4vw + .85rem, 3.6rem);
+  font-size: clamp(3.55rem, 4vw + 1.7rem, 4.45rem);
   line-height: .9;
   letter-spacing: -.035em;
   font-weight: 800;
@@ -110,7 +110,6 @@ h1, h2, h3, p { margin: 0; }
 .links a:hover { color: var(--accent); }
 
 .bio {
-  max-width: 40rem;
   margin-top: 2.25rem;
   font-size: clamp(1.125rem, 1.8vw, 1.3rem);
   line-height: 1.55;
@@ -128,7 +127,7 @@ h1, h2, h3, p { margin: 0; }
   margin-bottom: 2rem;
 }
 
-.timeline { list-style: none; padding: 0; margin: 0; max-width: 52rem; }
+.timeline { list-style: none; padding: 0; margin: 0; }
 .timeline > li {
   display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem;
   padding: 1.25rem 0;
@@ -164,9 +163,9 @@ h1, h2, h3, p { margin: 0; }
 .project:hover h3 { color: var(--accent); }
 .project p { margin-top: .2rem; color: var(--muted); }
 
-.interests { max-width: 42rem; font-size: 1.15rem; margin-bottom: 2.5rem; }
+.interests { font-size: 1.15rem; margin-bottom: 2.5rem; }
 
-.stack { margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem 2.5rem; max-width: 60rem; }
+.stack { margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem 2.5rem; }
 .stack dt { font-weight: 700; letter-spacing: -.01em; }
 .stack dd { margin: .2rem 0 0; color: var(--muted); }
 
